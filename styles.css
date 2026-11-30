@@ -156,6 +156,21 @@ h3 { font-family: var(--head); font-size: 1.15rem; line-height: 1.3; margin: 0 0
 .demo h2 { font-family: var(--head); font-size: clamp(1.5rem, 3vw, 1.9rem); letter-spacing: -.02em; margin: 0 0 10px; }
 .demo p { margin: 0 0 22px; max-width: 62ch; color: #E1F0EE; }
 .demo .small { margin: 18px 0 0; font-size: .92rem; color: #D2E8E5; }
+.demo a { color: var(--white); }
+.demo a:hover { color: var(--pale); }
+
+/* Demo login request form (teal panel) */
+.lead-form { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 16px; max-width: 900px; }
+.lead-form label { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: .95rem; color: var(--white); }
+.lead-form input, .lead-form select {
+  min-height: 48px; padding: 10px 12px; border-radius: 7px; border: 2px solid transparent;
+  font: inherit; font-weight: 400; color: var(--ink); background: var(--white);
+}
+.lead-form input:focus-visible, .lead-form select:focus-visible { outline: 3px solid var(--alert); outline-offset: 2px; }
+.lead-form .btns, .lead-form .small { grid-column: 1 / -1; }
+.lead-form .small { margin: 0; }
+button.btn { font: inherit; font-weight: 600; cursor: pointer; }
+@media (max-width: 760px) { .lead-form { grid-template-columns: 1fr; } }
 
 details { border-bottom: 1px solid var(--line); }
 details:first-of-type { border-top: 2px solid var(--ink); }

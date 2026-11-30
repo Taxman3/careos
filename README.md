@@ -1,7 +1,9 @@
 # careos (site)
 
-The careOS landing page: plain HTML and CSS, no build step, no scripts (only a JSON-LD block of company details for
-search engines), no tracking. Hosted on GitHub Pages.
+The careOS landing page: plain HTML and CSS, no build step, no tracking and no cookies. The only script is a short
+inline one for the demo login form (it puts the visitor's facility, role and phone into a WhatsApp message or an email
+to careOS; nothing is stored or sent elsewhere), plus a JSON-LD block of company details for search engines. Hosted on
+GitHub Pages.
 
 ## Files
 
@@ -30,8 +32,12 @@ Search the files for `TODO`:
    "Send mail as" sends from it). No personal address appears on the site.
    `support@`, `security@` and `privacy@` forward the same way; `security@` is also in `.well-known/security.txt`
    (renew its `Expires` date before 27 Nov 2027).
-6. **Screenshots.** Done: `img/patients.png`, `img/billing.png` (demo screens, names and
-   personal details blurred). To replace one, keep it under about 200 KB and blur anything that identifies a patient.
+6. **Screenshots.** Done: `img/lab-report-qr.png` (released lab report with the QR code), `img/triage-critical.png`
+   (triage danger-value flag), `img/patients.png`, `img/billing.png`. All from the demo, names and personal details
+   blurred. To replace one, keep it under about 200 KB and blur anything that identifies a patient. Captions say the
+   problem the screen solves, not the feature name.
+7. **Main call to action.** "Request a demo login" everywhere (header, hero, demo form). "Open the demo" is a small
+   link in the demo section only. Demo requests arrive on WhatsApp (0707 270 029) or at info@careos.company.
 
 ## Publish on GitHub Pages
 
