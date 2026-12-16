@@ -5,11 +5,18 @@ inline one for the demo login form (it puts the visitor's facility, role and pho
 to careOS; nothing is stored or sent elsewhere), plus a JSON-LD block of company details for search engines. Hosted on
 GitHub Pages.
 
+**Version 1.0.0** (stable), 16 December 2026. Live at https://careos.company
+
 ## Files
 
 | File | What it is |
 |---|---|
 | `index.html` | The page |
+| `lab-information-system.html` | Lab information system (LIS/LIMS) page |
+| `clinic-management-software.html` | Clinic management software page |
+| `sha-claims-software.html` | SHA claims and M-Pesa billing page |
+| `googlec05de13d93398680.html` | Google Search Console verification; do not delete |
+| `.well-known/security.txt` | Security contact; renew its expiry date before 27 Nov 2027 |
 | `styles.css` | All styling (system fonts, no external requests) |
 | `404.html` | "Page not found" page (GitHub Pages serves it automatically) |
 | `favicon.svg` | Browser tab icon |
@@ -20,9 +27,7 @@ GitHub Pages.
 | `robots.txt`, `sitemap.xml` | For search engines |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 
-## Before publishing: the TODO list
-
-Search the files for `TODO`:
+## Setup record
 
 1. **Domain.** Done: `careos.company` (Name.com, free first year, renews 24 Nov 2027 at about $25).
 2. **Demo address.** Done: `https://demo.careos.company` (named Cloudflare tunnel `careos-demo`, run by the demo service).
@@ -62,3 +67,7 @@ Search the files for `TODO`:
 - No real patient data, real hospital names or screenshots of real patients.
 - No claims of certification or compliance: write "designed toward" or "in line with".
 - No invented testimonials, statistics, customer logos or prices.
+
+## Version history
+
+- **1.0.0** (16 December 2026): first stable version. Homepage, lab, clinic and SHA claims pages, sitemap and Google Search Console verification.
